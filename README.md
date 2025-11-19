@@ -5,8 +5,6 @@
   
 - 📫 How to reach me **[Linked In](https://www.linkedin.com/in/rehab-ragab/)**
   
-- [![committers.top badge](https://user-badge.committers.top/egypt_public/RehabAbotalep.svg)](https://user-badge.committers.top/egypt_public/RehabAbotalep)
-
 ---
 ### Certifications and Badges
 <p align="center">
