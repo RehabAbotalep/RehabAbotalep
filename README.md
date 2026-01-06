@@ -28,34 +28,3 @@
  </a>
 </p>
 
----
-
-### Stats
-<p align="center">
-  <a href="https://github.com/RehabAbotalep?tab=repositories">
-    <img
-      align="center"
-      height="165"
-      src="https://github-readme-stats.vercel.app/api?username=RehabAbotalep&count_private=true&show_icons=true&custom_title=Github%20Status&theme=dark"
-    />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/RehabAbotalep?tab=repositories">
-    <img
-      align="center"
-      height="165"
-      src="https://github-readme-streak-stats.herokuapp.com/?user=RehabAbotalep&count_private=true&show_icons=true&custom_title=Github%20Status&theme=dark"
-    />
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/RehabAbotalep?tab=repositories">
-    <img
-      align="center"
-      width="423"
-      src="https://github-readme-stats.vercel.app/api/top-langs?username=RehabAbotalep&theme=dark&show_icons=true&locale=en&layout=compact"         
-    />
-  </a>
-</p>
-
