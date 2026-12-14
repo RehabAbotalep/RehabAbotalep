@@ -31,12 +31,12 @@ Microsoft MVP (DevOps) | Microsoft Certified: DevOps Engineer Expert (AZ-400) | 
 </p>
 
 <p align="center">
-    <img src="https://github.com/user-attachments/assets/749f347c-8134-4a5d-b6d8-f95ee3b2e402" alt="GitHub Foundations" width="150">
-    <img src="https://github.com/user-attachments/assets/82a19167-4b38-4347-ae0a-b67338d96bf2" alt="GitHub Actions" width="150">
-    <img src="https://github.com/user-attachments/assets/a0e70fd8-d196-44cd-81bb-693c8d4dccd4" alt="GitHub Copilot" width="150">
-    <img src="https://github.com/user-attachments/assets/557adb19-f708-4ca9-b8cc-57af39fa3468" alt="AZ-900" width="150">
-    <img src="https://github.com/user-attachments/assets/7ed8e794-0253-4d30-9a3d-34b6d24fc4b4" alt="AZ-400" width="150">
-    <img src="https://github.com/user-attachments/assets/c661bf94-4fb4-45b7-b6f5-abd0040f8511" alt="Terraform" width="150">
+    <img src="https://github.com/user-attachments/assets/749f347c-8134-4a5d-b6d8-f95ee3b2e402" alt="GitHub Foundations" width="100">
+    <img src="https://github.com/user-attachments/assets/82a19167-4b38-4347-ae0a-b67338d96bf2" alt="GitHub Actions" width="100">
+    <img src="https://github.com/user-attachments/assets/a0e70fd8-d196-44cd-81bb-693c8d4dccd4" alt="GitHub Copilot" width="100">
+    <img src="https://github.com/user-attachments/assets/557adb19-f708-4ca9-b8cc-57af39fa3468" alt="AZ-900" width="100">
+    <img src="https://github.com/user-attachments/assets/7ed8e794-0253-4d30-9a3d-34b6d24fc4b4" alt="AZ-400" width="100">
+    <img src="https://github.com/user-attachments/assets/c661bf94-4fb4-45b7-b6f5-abd0040f8511" alt="Terraform" width="100">
 </p>
 
 ## Find me
